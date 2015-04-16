@@ -1,4 +1,4 @@
-# 1.UIkidt:
+# 1.UIkit:
 一款轻量级、模块化的前端框架可快速构建强大的web前端界面;http://www.getuikit.net/
 
 # 2.jqueryUI
