@@ -1,6 +1,5 @@
 <h2>seajs.config</h2>
 <p>可以对 Sea.js 进行配置，让模块编写、开发调试更方便。<p>
-<pre>
 seajs.config({
 
 // 别名配置
@@ -40,7 +39,6 @@ alias: {
    // 文件编码
    charset: 'utf-8'
  });
-</pre>
 
  <p>alias：当<strong><i>模块标识</i></strong>很长时，用来简化之；<p>
  <p>paths：当<i>目录</i>比较深，或需要跨目录调用模块时，可以使用 paths 来简化书写<p>
