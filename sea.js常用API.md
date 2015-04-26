@@ -48,3 +48,17 @@
 <p>base:Sea.js 在解析顶级标识时，会相对 base 路径来解析。详情请参阅<strong><i>模块标识</i></strong></p>
 <p>charset:获取模块文件时，script 或 link标签的 charset 属性。 默认是 utf-8</p>
 <p><b>配置文件：配置可以直接写在 html 页面上，也可以独立出来成为一个文件。</b></p>
+
+<h2>seajs.use</h2>
+<p>用来在页面中加载一个或多个模块。</p>
+<pre><span class="pl-c">// // 并发加载模块 a 和模块 b，并在都加载完成时，执行指定回调</span>
+seajs.use([<span class="pl-s"><span class="pl-pds">'</span>./a<span class="pl-pds">'</span></span>, <span class="pl-s"><span class="pl-pds">'</span>./b<span class="pl-pds">'</span></span>], <span class="pl-k">function</span>(<span class="pl-smi">a</span>, <span class="pl-smi">b</span>) {
+  a.init();
+  b.init();
+});</pre>
+<p><b>注意：seajs.use 与 DOM ready 事件没有任何关系。如果某些操作要确保在 DOM ready 后执行，需要使用 jquery 等类库来保证，比如：</b>
+<pre>seajs.use([<span class="pl-s"><span class="pl-pds">'</span>jquery<span class="pl-pds">'</span></span>, <span class="pl-s"><span class="pl-pds">'</span>./main<span class="pl-pds">'</span></span>], <span class="pl-k">function</span>(<span class="pl-smi">$</span>, <span class="pl-smi">main</span>) {
+  $(<span class="pl-c1">document</span>).ready(<span class="pl-k">function</span>() {
+    main.init();
+  });
+});</pre></p>
