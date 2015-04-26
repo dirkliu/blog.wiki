@@ -46,5 +46,5 @@
 <p>preload:模块预加载：可以在普通模块加载前，提前加载并初始化好指定模块。</p>
 <p>debug:值为 true 时，加载器不会删除动态插入的 script 标签。插件也可以根据 debug 配置，来决策 log 等信息的输出。</p>
 <p>base:Sea.js 在解析顶级标识时，会相对 base 路径来解析。详情请参阅<strong><i>模块标识</i></strong></p>
-<p>charset:获取模块文件时，'<script>' 或 '<link>' 标签的 charset 属性。 默认是 utf-8</p>
+<p>charset:获取模块文件时，script 或 link标签的 charset 属性。 默认是 utf-8</p>
 <p><b>配置文件：配置可以直接写在 html 页面上，也可以独立出来成为一个文件。</b></p>
