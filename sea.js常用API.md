@@ -62,3 +62,6 @@ seajs.use([<span class="pl-s"><span class="pl-pds">'</span>./a<span class="pl-pd
     main.init();
   });
 });</pre></p>
+
+<h2>define</h2>
+<h2>require</h2>
